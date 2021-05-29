@@ -1,1 +1,1 @@
-Welcome to the az204-webhookfunction-dj wiki!
+Testing the az204-webhookfunction-dj wiki Webhook!
